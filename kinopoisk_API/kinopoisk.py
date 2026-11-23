@@ -1,4 +1,3 @@
-# Todo doc and ANOTATION, достать постер / isibjnstance read
 import requests
 
 
