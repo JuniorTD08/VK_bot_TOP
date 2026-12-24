@@ -1,11 +1,10 @@
 import requests
-
+import config
 
 
 class KinopoiskApi:
-
-    BASE_URL = "https://kinopoisk.dev/v1.5/movie"
-    HEADERS = {"X-API-KEY": "FKV6CYW-22G42TA-Q7B1MNV-658FP78"}
+    BASE_URL = "https://api.poiskkino.dev/v1.5/movie"
+    HEADERS = {"X-API-KEY": config.KP_API_KEY}
 
     def random_film(self):
         url = "https://api.poiskkino.dev/v1.5/movie/random"

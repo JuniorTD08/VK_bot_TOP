@@ -62,13 +62,6 @@ for event in longpoll.listen():
             film_name = user_message[8:]
             message, poster_url = kinopoisk.search_film(film_name)
             attachment = upload_poster(poster_url, user_id)
-        elif user_message == "/random":
-            message, poster_url = kinopoisk.random_film()
-            attachment = upload_poster(poster_url)
-        elif user_message.startswith("/search"):
-            film_name = user_message[8:]
-            message, poster_url = kinopoisk.search_film(film_name)
-            attachment = upload_poster(poster_url)
         else:
             message = "Я не знаю такую команду! Выберите команду на клавиатуре ниже."
 
